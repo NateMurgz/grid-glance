@@ -2,7 +2,8 @@
 
 UK electricity prices and grid carbon on your XENEON EDGE, with the cheapest time to plug in highlighted.
 
-![Grid Glance](1-thumbnail.png)
+<img width="1920" height="960" alt="1-thumbnail" src="https://github.com/user-attachments/assets/d376edb5-e383-47a4-ab85-908bed14ba7c" />
+
 
 ## Who it's for
 
